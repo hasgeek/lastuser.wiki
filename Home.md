@@ -1,2 +1,3 @@
 # Development Environment
-[https://github.com/hasgeek/lastuser/wiki/MacOS-Setup](Mac OS Setup)
+
+[Mac OS Setup](https://github.com/hasgeek/lastuser/wiki/MacOS-Setup)
